@@ -1,0 +1,2 @@
+# 6549e0d1-9517-4154-8c8f-76c82a56c4f6-hero-1
+Hero section variant 1 for 6549e0d1-9517-4154-8c8f-76c82a56c4f6
